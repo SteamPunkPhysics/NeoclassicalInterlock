@@ -307,11 +307,11 @@ theorem full_metrology_from_electron_mass
     (3) Symmetric three-port equal-area `SO(3) ⊂ SU(3)` scattering matrix `M = 2 B - I₃` (`det M = 1`)
         and traceless Lie generator `K = 3 B - I₃` (`Tr K = 0`, `SU3_Volume_Preserving_Scattering_v2`);
     (4) Complete 5-equation ideal-fluid variable-volume bubbly-liquid full compliance share
-        `C_g / C + (V₀/2)(Cg'/C) + α(7 - 6α)/(4(1 + 2α))` (`Fresnel_Mechanics_v2` `TP-1140`);
+        `C_g / C + (V₀/2)(Cg'/C) + α(7 - 6α)/(4(1 + 2α))` (`Fresnel_Mechanics_v2`, `doi:10.5281/zenodo.17292052`);
     (5) Pure simultaneity isolation `t_SR - τ_LET = -v x_SR / c²`, `γ²` remote baseline split,
         1887 Cleveland July air fringe bracket `(341/10000, 342/10000)`, and phased-array steering
-        fork `sin δθ_RS = γ² (v/c)(c_s/c)` (`Simultaneity_Exception_v2`, `Phased_Array_Simultaneity_v2`,
-        `Michelson_Morley_Gas_Remainder_v2`). -/
+        fork `sin δθ_RS = γ² (v/c)(c_s/c)` (`doi:10.5281/zenodo.21008062`, `doi:10.5281/zenodo.21232346`,
+        `doi:10.5281/zenodo.24484614`). -/
 theorem v3_restored_corpus_interlock :
     (canonicalMedium.t1 - (φ + 2) / 5 = (φ + 2) / (5 * φ ^ 10) ∧
      QPhi.toReal (noC2CtrlDiffQPhi ((10000000 / 1370362253 : ℚ) ^ 2)) < 0 ∧

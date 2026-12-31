@@ -6,8 +6,8 @@ module
   Constructive Cosserat Relativity, Single-Elimination Split-Complex Schur Contraction,
   Fizeau-Lorentz-Zeeman Carried-Compliance Drag, Complete Ideal-Fluid Bubbly-Liquid Compliance Custody,
   Open-Gas CMB Operators (`Branch F` vs. `D_C`), Simultaneity Isolation, and Phased-Array Minkowski Closure
-  (`Mechanical_Constancy_v2`, `Fresnel_Mechanics_v2`, `Simultaneity_Exception_v2`,
-   `Phased_Array_Simultaneity_v2`, `Michelson_Morley_Gas_Remainder_v2`, `P_bridge_v2`, `P_roadmap_engineering_v2`)
+  (`Mechanical_Constancy_v2`, `Fresnel_Mechanics_v2`, `doi:10.5281/zenodo.21008062`,
+   `doi:10.5281/zenodo.21232346`, `doi:10.5281/zenodo.24484614`, `P_bridge_v2`, `P_roadmap_engineering_v2`)
   consuming `GoldenCosseratLagrangian` and `M04_WholeResponseSchur`:
   - Moving-resonator round-trip phase-closure uniqueness: preserving angle-independent round-trip phase
     `Φ(θ) = 2 k r(θ) √(1 - β² sin² θ) / (1 - β²) = Φ_*` uniquely locks `r(θ) = a_⊥ √(1 - β²) / √(1 - β² sin² θ)`
@@ -309,7 +309,7 @@ theorem fresnel_carried_compliance_and_bubble_separation
         and the 1887 Cleveland July air fringe shift (`L = 11 m, λ₀ = 589 nm, v_July = 374.5 km/s`)
         satisfy certified rational brackets:
         - STP Air (`n = 1000293 / 10^6`): `Branch F ∈ (8953/1000, 8954/1000)` km/s;
-        - 1887 Cleveland July Air Fringe (`Michelson_Morley_Gas_Remainder_v2`): `ΔN_F ∈ (341/10000, 342/10000)`;
+        - 1887 Cleveland July Air Fringe (`doi:10.5281/zenodo.24484614`): `ΔN_F ∈ (341/10000, 342/10000)`;
         - Helium (`n = 1000035 / 10^6`): `Branch F ∈ (3094/1000, 3095/1000)` km/s. -/
 theorem second_order_gas_operators_and_cmb_wind_bounds
     (ω' kx' kperp b γ χ : ℝ) (hγ : γ ^ 2 * (1 - b ^ 2) = 1) (hn2 : 1 + χ ≠ 0) :
@@ -591,7 +591,7 @@ theorem ideal_fluid_bubble_full_compliance_share
 /-! ## 4. Pure Simultaneity Isolation & Phased-Array Minkowski-Package Closure -/
 
 /-- **Pure Simultaneity Isolation, `γ²` Remote Baseline Split, Unidirectional `1/(1 + β)` Transit,
-    and Co-Moving Bell-String Asymmetry (`Simultaneity_Exception_v2` Theorems 2.1, 3.1 & 4.1)**:
+    and Co-Moving Bell-String Asymmetry (`doi:10.5281/zenodo.21008062`)**:
     Under `γ² (1 - (v / c)²) = 1` (`c ≠ 0`):
     (1) Special-relativity `(x_SR, t_SR)` and preferred-foliation `(ξ_LET, τ_LET)` coordinates agree
         identically on spatial contraction (`x_SR = ξ_LET = γ (X - v T)`) and differ solely by the
@@ -639,7 +639,7 @@ theorem simultaneity_isolation_and_gamma_sq_projection
     field_simp [hc, hL0, h1m]
 
 /-- **Phased-Array Steering Fork & Four-Way Minkowski-Package Closure Identity
-    (`Phased_Array_Simultaneity_v2` Theorems 2.1 & 4.1)**:
+    (`doi:10.5281/zenodo.21232346`)**:
     (1) Physical emission-schedule fork: broadside absolute-simultaneity firing (`ΔT_AS = 0`) vs.
         reified Einstein-simultaneity firing (`Δt_E = 0 ⇔ ΔT_RS = γ (v / c²) Δx'`) produces the
         dimensionless acoustic beam-steering offset `c_s (ΔT_RS / (Δx' / γ)) = γ² (v / c)(c_s / c)`;

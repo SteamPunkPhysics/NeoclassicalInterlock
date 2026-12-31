@@ -45,71 +45,85 @@ sources:
   - title: "The Substrate Action: One Lagrangian for the Golden-Rhombohedral Cosserat Medium"
     authors: ["Shiva Meucci"]
     type: paper
-    id: "doi:10.5281/zenodo.17283943"
+    id: "doi:10.5281/zenodo.17283942"
     relationship: formalizes
     author_endorsement: participated
-    note: "Source for Challenge theorems 1 and 2 (species_blind_hinge_fixed_point in Section 1.2 and cosserat_dispersion_factorization_exact in Appendix B Eq. (24) of program edition v2) and central GoldenCosseratLagrangian definitions in M05."
+    note: "Source for Challenge theorems 1 and 2 (species_blind_hinge_fixed_point in Section 1.3 Theorem 1.1 and cosserat_dispersion_factorization_exact in Appendix B Theorem B.1 Eq. (28)) and central GoldenCosseratLagrangian definitions in M05."
   - title: "The Fine-Structure Constant as a Hydrodynamic Eigenvalue: Vortex Saturation in a Cosserat-Elastic Model"
     authors: ["Shiva Meucci"]
     type: paper
     id: "doi:10.5281/zenodo.20100312"
     relationship: formalizes
     author_endorsement: participated
-    note: "Source for Challenge theorem 3 (zero_input_alpha_and_sextic_conversion_uniqueness in Sections 2-3, Proposition 2.1, Theorems 3.1 and 3.3, and Section 3.3 of program edition v5: golden-ring primitives, uniqueness and 15-digit enclosure of the saturation root on (0, sqrt(3 phi^-5)], and sextic conversion root u_c) and M06."
-  - title: "Pauli and Zeeman Gauge Symmetry and SU(3) QCD Geometry in a Cosserat Medium"
+    note: "Source for Challenge theorem 3 (zero_input_alpha_and_sextic_conversion_uniqueness in Part I, Sections 2-3, Propositions 2.1 and 2.3 and Theorems 3.1, 3.3, and 3.4: golden-ring primitives, hexecontahedron hinge-gap syzygy, uniqueness and 15-digit enclosure of the saturation root on (0, sqrt(3 phi^-5)], and sextic conversion root u_c) and M06."
+  - title: "Unified Emergence of Gauge Symmetries and Quantum Phenomena from Volume-Preserving Dynamics in the Golden-Rhombohedral Vacuum"
     authors: ["Shiva Meucci"]
     type: paper
     id: "doi:10.5281/zenodo.18051319"
     relationship: formalizes
     author_endorsement: participated
-    note: "Source (with companion archival preprints doi:10.5281/zenodo.17333267 and doi:10.5281/zenodo.18060679, unified in program edition P_gauge_v3 Section 4.2 Theorem 4.1 and P_boundary_mechanics_v2) for Challenge theorem 5 (RingPassage.vortex_ring_half_saturation_escape_iff, threshold 1728 pi^2 < 3125 R^4 for paths starting at ray 0) and supporting Hopf syzygy and degree-35 Bernstein barrier proofs in M08 and M13."
-  - title: "Mechanical Constancy: Lorentz-FitzGerald Contraction and Matter-Wave Manufacture in a Stationary Medium"
+    note: "Source (consolidating archival preprint doi:10.5281/zenodo.17333266) for Challenge theorem 5 (RingPassage.vortex_ring_half_saturation_escape_iff in Section 8.2 Theorem 8.1, threshold 1728 pi^2 < 3125 R^4 for paths starting at ray 0, paired with Proposition 8.2) and supporting Z_6 hypercharge, two-shell nucleon, and degree-35 Bernstein barrier proofs in M08 and M13."
+  - title: "Lorentz-FitzGerald Contraction as the Unique Closure Condition for Moving Spherical-Harmonic Cavities"
     authors: ["Shiva Meucci"]
     type: paper
-    id: "doi:10.5281/zenodo.19880350"
+    id: "doi:10.5281/zenodo.19880349"
     relationship: formalizes
     author_endorsement: participated
-    note: "Source for Challenge theorem 6 (moving_boundary_pencil_and_de_broglie_manufacture, Section 4 Theorem 4.1 of program edition v2) and supporting split-complex single-elimination contraction and simultaneity identities in M09 (with companion preprints doi:10.5281/zenodo.21008062, doi:10.5281/zenodo.21232346, and doi:10.5281/zenodo.24484614)."
-  - title: "Fresnel's Mechanical Legacy Recovered: Carried Compliance, Bubble-Acoustic Separation, and Second-Order Dispersion"
+    note: "Source for Challenge theorem 6 (moving_boundary_pencil_and_de_broglie_manufacture in Section 8.2 Theorem 8.1) and supporting split-complex single-elimination contraction (Section 7 Theorem 7.1) and golden-boost identities (Section 8.3 Proposition 8.3) in M09 (with companion preprints doi:10.5281/zenodo.21008062, doi:10.5281/zenodo.21232346, and doi:10.5281/zenodo.24484614)."
+  - title: "Fresnel's Mechanical Legacy Recovered: How Bubble Acoustics Unifies Partial Drag, Velocity Addition, and Atomic Polarization"
     authors: ["Shiva Meucci"]
     type: paper
-    id: "doi:10.5281/zenodo.17294987"
+    id: "doi:10.5281/zenodo.17292052"
     relationship: formalizes
     author_endorsement: participated
-    note: "Source for Challenge theorem 7 (ideal_fluid_bubble_full_compliance_share, Section 2.2 and Appendix A Theorem A.1 of program edition v2, where the manuscript reduces the linearized five-equation system (A1)-(A5) to the explicit 4 x 4 dispersion matrix M(V, U) at unit wavenumber and the Lean formalization establishes (M V 0).det, HasDerivAt partials dV0 and dU0, -dU0 / dV0 = f_drag C_A s_imp s_bern alpha, and the fixed-parameter alpha -> 0 limit of f_drag)."
-  - title: "The Hydrogen 1s Ground State as a Coupled Cosserat Carrier Mode (SixPapers v3 Working Manuscript v2)"
+    note: "Source for Challenge theorem 7 (ideal_fluid_bubble_full_compliance_share in Section 2 Subsections 2.2-2.3 and Appendix A Theorem A.1 Eq. (25), where the manuscript reduces the linearized five-equation system (A1)-(A5) to the explicit 4 x 4 dispersion matrix M(V, U) at unit wavenumber and the Lean formalization establishes (M V 0).det, HasDerivAt partials dV0 and dU0, -dU0 / dV0 = f_drag C_A s_imp s_bern alpha, guarded spherical specialization, and the fixed-parameter alpha -> 0 limit of f_drag)."
+  - title: "Hydrogen 1s as a One-Particle Closure Theorem: The Gapped Rotational Carrier, the Exact Ground State, and Exterior Transparency"
     authors: ["Shiva Meucci"]
     type: paper
     relationship: formalizes
     author_endorsement: participated
-    note: "Unarchived author working preprint (not yet assigned a standalone DOI; disclosed as an unconfirmable external manuscript with no priority or reception claim resting on it) formalized by Challenge theorem 4 (hydrogen_1s_radial_closure, Hydrogen Ground-State Closure v2 Section 4 Theorem 4.1)."
-  - title: "All Primes Are Forbidden Harmonics: Saturation Uniqueness, Spherical Designs, and Supersingular Duality"
+    note: "Unarchived author working preprint (not yet assigned a standalone DOI; disclosed as an unconfirmable external manuscript with no priority or reception claim resting on it) formalized by Challenge theorem 4 (hydrogen_1s_radial_closure, Section 4 Theorem 4.1)."
+  - title: "Every Prime is a Forbidden Harmonic: How Icosahedral Geometry Forces the Supersingular Primes — Machine-Verified Proofs in Lean 4"
     authors: ["Shiva Meucci"]
     type: paper
-    id: "doi:10.5281/zenodo.18696119"
+    id: "doi:10.5281/zenodo.18696118"
     relationship: background
     author_endorsement: participated
     note: "Companion mathematical paper formalized in supporting non-selected library modules M02 and M12 (burnside_zero_iff, 62-station cubature design, and V_6 orientation recovery)."
-  - title: "The Golden-Ratio Polyhedral Loop"
+  - title: "The Golden-Ratio Polyhedral Loop: A Complete Forward Cycle with Algebraic and Geometric Closure"
     authors: ["Shiva Meucci"]
     type: paper
     id: "doi:10.5281/zenodo.18616731"
     relationship: background
     author_endorsement: participated
     note: "Companion geometry paper formalized in supporting library modules M01 and M03 (Z[phi] unit arithmetic supplying phi^8 + (34 - 21 phi) = 47 and 5 phi^-4 + 3 phi^-5 = 1 for M06/M13, plus kite convexity, degree-6 overlap, and SL(2, F_5) perfection)."
-  - title: "SU(3) from Volume-Preserving Three-Channel Wave Scattering: Pathwise Traceless Generators and the Symmetric Acoustic Triple Junction"
+  - title: "SU(3) from Volume-Preserving Dynamics: Maxwell's Geometric Structure of Three-Dimensional Wave Scattering"
     authors: ["Shiva Meucci"]
     type: paper
     id: "doi:10.5281/zenodo.17333050"
     relationship: background
     author_endorsement: participated
     note: "Companion wave-scattering paper formalized in supporting non-selected declarations of M08 (acoustic_triple_junction_su3_and_traceless_generator)."
-  - title: "Unpublished SixPapers v3 Supporting Working Manuscripts: Impedance Coupling (v2), Experimental Fingerprints (v2), and Boundary-Matched Gravity (v10)"
+  - title: "Boundary-Matched Exterior Gravity from Atomic Closure: Stored-Load Impedance Invariance, Newton's Constant, and Collective Disk Susceptibility"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.25824276"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion gravitation paper formalized in supporting non-selected declarations of M10, M12, and M13 (three-form Newton G identity and rational SI enclosures, canonical load delta_g = 2 U impedance invariance, PPN (1, 1) and dynamic Hopf cone match, and collective disk susceptibility)."
+  - title: "The Atomic Reversal Boundary, the Forward Dimensional Chain, and Coupled Cosserat Quantum-Defect Spectroscopy"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.25824282"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion atomic-boundary and quantum-defect paper formalized in supporting non-selected declarations of M04, M07, M10, and M12 (bordered four-part block-Schur elimination, dual optical-gap low-energy invariance, walk-ledger mass-ratio rules, and electron-mass-free Penning recoil)."
+  - title: "Unpublished Supporting Working Manuscripts: Impedance Coupling, Boundary Mechanics, and Laboratory Fingerprints"
     authors: ["Shiva Meucci"]
     type: paper
     relationship: background
     author_endorsement: participated
-    note: "Unarchived author working preprints (disclosed as unconfirmable external manuscripts with no priority or reception claim resting on them) formalized in supporting non-selected declarations of M04, M07, M10, M11, M12, and M13 (bordered block-Schur graph equivalence, 4f/171Yb+ moment bounds, shear-tower walk ledger, Newton G consistency and rational enclosures, and collective disk dispersion; cf. Sanner et al. doi:10.1038/s41586-019-0972-2 and Klein 1884)."
+    note: "Unarchived author working preprints (disclosed as unconfirmable external manuscripts with no priority or reception claim resting on them; cf. companion archived preprint doi:10.5281/zenodo.18060679) formalized in supporting non-selected declarations of M04, M07, M08, and M11 (two-port Hopf rank-3 syzygies and finite-k slope, 4f/171Yb+ orientation-free moment bounds, and OwedContinuumBridges consistency; cf. Sanner et al. doi:10.1038/s41586-019-0972-2 and Klein 1884)."
   - title: "Microcontinuum Field Theories I: Foundations and Solids"
     authors: ["A. Cemal Eringen"]
     type: book
