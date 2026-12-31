@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NeoclassicalInterlock.species_blind_hinge_fixed_point",
+    "NeoclassicalInterlock.cosserat_dispersion_factorization_exact",
+    "NeoclassicalInterlock.zero_input_alpha_and_sextic_conversion_uniqueness",
+    "NeoclassicalInterlock.hydrogen_1s_radial_closure",
+    "NeoclassicalInterlock.RingPassage.vortex_ring_half_saturation_escape_iff",
+    "NeoclassicalInterlock.moving_boundary_pencil_and_de_broglie_manufacture",
+    "NeoclassicalInterlock.ideal_fluid_bubble_full_compliance_share"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

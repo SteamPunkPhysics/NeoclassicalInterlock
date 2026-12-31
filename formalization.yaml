@@ -1,0 +1,195 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Validated Cosserat Root Enclosures, Sublevel-Set Escape Thresholds, and Two-Phase Wave Dispersion"
+  description: >-
+    Lean 4 / Mathlib formalization (thirteen interlocked modules M01..M13, with seven principal
+    theorems across three result families selected in Challenge.lean and comparator.json) establishing
+    micropolar Cosserat dispersion and validated real root enclosures via Q(phi) endpoint certificates,
+    topological sublevel-set escape thresholds, and variable-volume two-phase acoustic wave dispersion.
+    First, for golden-rhombohedral Cosserat continuum mechanics, we prove the algebraic fixed-point
+    equivalence ellA = ellO <-> eta_h = 1 for the prescribed acute and obtuse couple-stress
+    length-squared formulas (yielding (17/300) b^2 for eta_h > 0, b != 0), derive the exact pre-slice
+    2 x 2 Cosserat dispersion determinant factorization defect (A_R - mu J) rho z ((mu + kappa) k^2 - rho z),
+    prove directly over R from phi = (1 + sqrt 5)/2 with zero free numerical parameters in the
+    specified saturation equation F(x) = 34 - 21 phi that F admits a unique root alpha on
+    (0, sqrt(3 phi^-5)] enclosed within 137.035999084860 < alpha^-1 < 137.035999084862 (whereas
+    F(x) = 0 has no root on that interval) together with a unique positive root u_c of the associated
+    sextic equation and certified rational enclosures of u_c and 1 - exp(-2 u_c)(1 + 2 u_c + 2 u_c^2),
+    and prove pointwise HasDerivAt closure of the 3D radial 1s Schroedinger ODE for r != 0 alongside
+    algebraic virial relations among the supplied closed-form energy expressions. Second, on any
+    topological space X with R > 0, we prove the necessary and sufficient threshold
+    1728 pi^2 < 3125 R^4 for a continuous path starting at ray 0 with radius tending to infinity to
+    remain strictly inside the half-saturation sublevel s / (1 + s) < 1/2 under explicit axial-ray
+    (haxis) and R/2-shell (hsphere) strain hypotheses (complemented in M08 and M13 by a conditional
+    degree-35 Bernstein polynomial series certificate). Third, we prove moving-boundary convective
+    coefficient cancellation, positive-branch frequency scaling omega = omega_0 / gamma = omega_lab - v k_dB,
+    and Lorentz phase identities, together with the exact rest determinant, HasDerivAt partial
+    derivatives at (V_0, 0), implicit-slope drag ratio -dU0 / dV0 = f_drag C_A s_imp s_bern alpha of
+    the explicit reduced 4 x 4 bubbly-liquid dispersion matrix M(V, U) at unit wavenumber, guarded
+    spherical specialization (C_A = 1/2, s_imp = s_bern = 1 under 1 + 2 alpha != 0), and
+    fixed-parameter dilute limit (alpha -> 0) of the scalar drag coefficient f_drag C_A s_imp s_bern.
+    The broader NeoclassicalInterlock library (M01..M13) imported by Solution.lean also contains
+    supporting polyhedral symmetry, spherical-design, bordered block-Schur, two-port susceptibility,
+    and coupling consistency modules.
+  authors: ["Shiva Meucci"]
+  responsible_maintainers: ["Shiva Meucci"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math-ph", "math.AP", "math.CA"]
+  msc2020: ["74A60", "81Q05"]
+
+sources:
+  - title: "The Substrate Action: One Lagrangian for the Golden-Rhombohedral Cosserat Medium"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.17283943"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Source for Challenge theorems 1 and 2 (species_blind_hinge_fixed_point in Section 1.2 and cosserat_dispersion_factorization_exact in Appendix B Eq. (24) of program edition v2) and central GoldenCosseratLagrangian definitions in M05."
+  - title: "The Fine-Structure Constant as a Hydrodynamic Eigenvalue: Vortex Saturation in a Cosserat-Elastic Model"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.20100312"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Source for Challenge theorem 3 (zero_input_alpha_and_sextic_conversion_uniqueness in Sections 2-3, Proposition 2.1, Theorems 3.1 and 3.3, and Section 3.3 of program edition v5: golden-ring primitives, uniqueness and 15-digit enclosure of the saturation root on (0, sqrt(3 phi^-5)], and sextic conversion root u_c) and M06."
+  - title: "Pauli and Zeeman Gauge Symmetry and SU(3) QCD Geometry in a Cosserat Medium"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.18051319"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Source (with companion archival preprints doi:10.5281/zenodo.17333267 and doi:10.5281/zenodo.18060679, unified in program edition P_gauge_v3 Section 4.2 Theorem 4.1 and P_boundary_mechanics_v2) for Challenge theorem 5 (RingPassage.vortex_ring_half_saturation_escape_iff, threshold 1728 pi^2 < 3125 R^4 for paths starting at ray 0) and supporting Hopf syzygy and degree-35 Bernstein barrier proofs in M08 and M13."
+  - title: "Mechanical Constancy: Lorentz-FitzGerald Contraction and Matter-Wave Manufacture in a Stationary Medium"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.19880350"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Source for Challenge theorem 6 (moving_boundary_pencil_and_de_broglie_manufacture, Section 4 Theorem 4.1 of program edition v2) and supporting split-complex single-elimination contraction and simultaneity identities in M09 (with companion preprints doi:10.5281/zenodo.21008062, doi:10.5281/zenodo.21232346, and doi:10.5281/zenodo.24484614)."
+  - title: "Fresnel's Mechanical Legacy Recovered: Carried Compliance, Bubble-Acoustic Separation, and Second-Order Dispersion"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.17294987"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Source for Challenge theorem 7 (ideal_fluid_bubble_full_compliance_share, Section 2.2 and Appendix A Theorem A.1 of program edition v2, where the manuscript reduces the linearized five-equation system (A1)-(A5) to the explicit 4 x 4 dispersion matrix M(V, U) at unit wavenumber and the Lean formalization establishes (M V 0).det, HasDerivAt partials dV0 and dU0, -dU0 / dV0 = f_drag C_A s_imp s_bern alpha, and the fixed-parameter alpha -> 0 limit of f_drag)."
+  - title: "The Hydrogen 1s Ground State as a Coupled Cosserat Carrier Mode (SixPapers v3 Working Manuscript v2)"
+    authors: ["Shiva Meucci"]
+    type: paper
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Unarchived author working preprint (not yet assigned a standalone DOI; disclosed as an unconfirmable external manuscript with no priority or reception claim resting on it) formalized by Challenge theorem 4 (hydrogen_1s_radial_closure, Hydrogen Ground-State Closure v2 Section 4 Theorem 4.1)."
+  - title: "All Primes Are Forbidden Harmonics: Saturation Uniqueness, Spherical Designs, and Supersingular Duality"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.18696119"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion mathematical paper formalized in supporting non-selected library modules M02 and M12 (burnside_zero_iff, 62-station cubature design, and V_6 orientation recovery)."
+  - title: "The Golden-Ratio Polyhedral Loop"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.18616731"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion geometry paper formalized in supporting library modules M01 and M03 (Z[phi] unit arithmetic supplying phi^8 + (34 - 21 phi) = 47 and 5 phi^-4 + 3 phi^-5 = 1 for M06/M13, plus kite convexity, degree-6 overlap, and SL(2, F_5) perfection)."
+  - title: "SU(3) from Volume-Preserving Three-Channel Wave Scattering: Pathwise Traceless Generators and the Symmetric Acoustic Triple Junction"
+    authors: ["Shiva Meucci"]
+    type: paper
+    id: "doi:10.5281/zenodo.17333050"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion wave-scattering paper formalized in supporting non-selected declarations of M08 (acoustic_triple_junction_su3_and_traceless_generator)."
+  - title: "Unpublished SixPapers v3 Supporting Working Manuscripts: Impedance Coupling (v2), Experimental Fingerprints (v2), and Boundary-Matched Gravity (v10)"
+    authors: ["Shiva Meucci"]
+    type: paper
+    relationship: background
+    author_endorsement: participated
+    note: "Unarchived author working preprints (disclosed as unconfirmable external manuscripts with no priority or reception claim resting on them) formalized in supporting non-selected declarations of M04, M07, M10, M11, M12, and M13 (bordered block-Schur graph equivalence, 4f/171Yb+ moment bounds, shear-tower walk ledger, Newton G consistency and rational enclosures, and collective disk dispersion; cf. Sanner et al. doi:10.1038/s41586-019-0972-2 and Klein 1884)."
+  - title: "Microcontinuum Field Theories I: Foundations and Solids"
+    authors: ["A. Cemal Eringen"]
+    type: book
+    id: "doi:10.1007/978-1-4612-0555-5"
+    relationship: background
+    note: "Standard continuum-mechanics reference for micropolar (Cosserat) elasticity, couple-stress moduli, and coupled translational-rotational wave dispersion."
+  - title: "Conservation equations of general form for two-phase flow, and their application to acoustic wave propagation in bubbly liquids"
+    authors: ["Andrea Prosperetti", "Leendert van Wijngaarden"]
+    type: paper
+    id: "doi:10.1017/S0022112076002735"
+    relationship: background
+    note: "Classical two-phase bubbly-liquid conservation reference motivating the variable-volume added-mass and Bernoulli coupling model whose reduced 4 x 4 dispersion matrix M(V, U) at unit wavenumber and scalar drag coefficient f_drag are analyzed in ideal_fluid_bubble_full_compliance_share."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
+    relationship: builds-on
+    note: >-
+      Builds on pinned Mathlib v4.37.1 (commit 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf), including
+      Mathlib.Analysis.SpecialFunctions.ExpDeriv, Mathlib.Topology.Order.IntermediateValue, and
+      Mathlib.RingTheory.Polynomial.Bernstein (bernsteinPolynomial, used in M13's conditional
+      degree-35 ring-passage certificate). In supporting non-selected library modules, M04 and M12
+      formulate bordered block-Schur elimination with affine readout alongside
+      Mathlib.LinearAlgebra.Matrix.SchurComplement, and M03 gives an explicit diag(2, 3) commutator
+      and four-transvection Whitehead proof of commutator SL2F5 = top alongside Mathlib's general
+      Matrix.SL2.commutator_eq_top (Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean:848-919).
+  - id: "doi:10.5281/zenodo.18616695"
+    relationship: supersedes
+    note: >-
+      Consolidates and supersedes the author's earlier standalone Lean 4 repository
+      SteamPunkPhysics/Polyhedral-Loop-Lean (v1.0-polyhedral-loop-lean, doi:10.5281/zenodo.18616695,
+      accompanying doi:10.5281/zenodo.18616731), porting and extending its golden-ring unit
+      arithmetic, planar-kite convexity interval, degree-6 overlap, binary icosahedral spin-cost
+      selection, and SL(2, F_5) perfection proofs under the Lean v4.37.1 module system (with zero
+      sorryAx, zero Lean.ofReduceBool, and zero custom axioms) in supporting library modules
+      M01_GoldenRing and M03_PolyhedralBelt.
+  - id: "doi:10.5281/zenodo.18695616"
+    relationship: supersedes
+    note: >-
+      Consolidates and supersedes the author's earlier standalone Lean 4 repository
+      SteamPunkPhysics/Primes-as-Forbidden-Harmonics (v1.0.0, doi:10.5281/zenodo.18695616,
+      accompanying doi:10.5281/zenodo.18696118), porting and extending its polyhedral Molien-gap
+      identities, Frobenius degree-29 reciprocity, odd-rank hyperoctahedral prime coverage,
+      supersingular Horner root certificates, 62-station spherical 11-design cubature, and V_6
+      rank-46 orientation-recovery proofs under the Lean v4.37.1 module system (with zero sorryAx,
+      zero Lean.ofReduceBool, and zero custom axioms) in supporting library modules
+      M02_HarmonicsAndDesign and M12_ObserverAndSchurContinuations.
+
+status:
+  scope: >-
+    Proves all declarations across M01..M13 and the seven principal Challenge.lean theorems with
+    zero sorryAx, zero Lean.ofReduceBool (native_decide), and zero custom axioms (every proved
+    declaration depends solely on subsets of {propext, Classical.choice, Quot.sound}). Novelty of
+    individual algebraic, analytic, and continuum lemmas relative to the broader literature has not
+    been independently established by external journal peer review and is recorded as unknown; the
+    formalization certifies internal mathematical soundness and cross-module parameter consistency
+    from standard Mathlib definitions. Scope boundaries: empirical identification of model parameters
+    with physical constants, elimination of the five linearized fluid equations (A1)-(A5) in the
+    companion paper to the explicit 4 x 4 reduced matrix M(V, U) at unit wavenumber, representation-theoretic
+    harmonic identifications in supporting modules M02 and M03, and 3D nonlinear Sobolev weak-solution
+    PDE existence lie outside the compared propositions, and ten open continuum-to-discrete physical
+    bridge relations are never asserted as global axioms, appearing instead only as fields of the
+    explicit hypothesis structure OwedContinuumBridges in M11 and M13 (proved jointly satisfiable in
+    owed_bridges_nonempty).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Google Gemini", "OpenAI GPT"]
+      framework: "Antigravity"
+      tool_setup: "Human-directed Lean 4 / Mathlib formalization engineering, symbolic interval-enclosure synthesis, and statement-to-manuscript alignment checking."
+  notes: >-
+    Conceived, architected, and directed by Shiva Meucci, with AI assistance for Lean 4 proof
+    elaboration against Mathlib v4.37.1 and documentation drafting. Every theorem and rational
+    enclosure in M01..M13 was checked by the Lean 4 v4.37.1 kernel via lake build, while Palomar
+    independent kernel replay (con-ron --verified) verifies the seven Comparator-selected
+    declarations in Solution.lean together with their transitive exported proof dependencies.
+
+review:
+  status: self-assessed
+  notes: "Checked locally on Lean v4.37.1 via lake build across all thirteen modules M01..M13 and Solution (zero sorryAx, zero Lean.ofReduceBool, and zero custom axioms), with con-ron --verified independent kernel replay verifying the seven Comparator-selected Solution declarations and their transitive exported dependencies (plus a separate local pre-submission con-ron --verified replay across the broader M01..M13 library); configured for Comparator and independent kernel verification of the seven selected declarations via .github/workflows/palomar.yml. No external journal peer review is claimed."
