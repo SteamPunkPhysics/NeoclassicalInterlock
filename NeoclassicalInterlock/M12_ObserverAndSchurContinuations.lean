@@ -711,7 +711,7 @@ theorem gap_shift {η r s d : ℝ} (hr : 0 < r) (h : lower 1 η r s d) :
   have hf : 0 < 1 - r * d := by rw [lt_div_iff₀ hr] at hu; nlinarith
   exact sub_pos.mp (hid.symm ▸ (div_pos (mul_pos (mul_pos hη hd) hf) hr) : 0 < (1 - s) / r - d)
 
-theorem disk_and_faces (B : OwedContinuumBridges canonicalMedium)
+theorem disk_and_faces (B : ContinuumSectorBridges canonicalMedium)
     {ι : Type*} [Fintype ι] (A : ι → Face.Clamped) (w k : ι → ℝ)
     (hw : ∀ i, 0 ≤ w i) (b : ℝ) (hb : 0 ≤ b)
     (hκ : 0 < ∑ i, w i * (A i).κ)

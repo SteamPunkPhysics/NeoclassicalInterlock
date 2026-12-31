@@ -592,7 +592,7 @@ namespace Interlock
 
 noncomputable section
 
-abbrev Bridges := OwedContinuumBridges canonicalMedium
+abbrev Bridges := ContinuumSectorBridges canonicalMedium
 
 def planck : ℝ := (662607015 / 100000000 : ℝ) / 10 ^ 34
 def light : ℝ := 299792458
@@ -685,7 +685,7 @@ theorem common_solution :
     Nonempty Bridges ∧ ∃! p : ℝ × ℝ,
       (∀ L : GoldenCosseratLagrangian, Medium.closes L p) ∧ ∀ B : Bridges, readings p B := by
   obtain ⟨⟨x, u⟩, hp, huniq⟩ := Medium.one_state
-  refine ⟨owed_bridges_nonempty, (x, u), ⟨hp, ?_⟩, fun q hq => huniq q hq.1⟩
+  refine ⟨sector_bridges_nonempty, (x, u), ⟨hp, ?_⟩, fun q hq => huniq q hq.1⟩
   intro B
   have he := (Medium.closes_iff canonicalMedium x u).mp (hp canonicalMedium)
   have hx : B.C_coul = x := B.coulomb_alpha_coupling.trans he.1.symm
@@ -713,13 +713,13 @@ def agrees (v : ℕ × ℝ × ℝ) (B : Bridges) : Prop :=
     a = B.f_rev ∧ b = B.f_rev ∧
     boundaryG B me = towerG me a ∧ boundaryG B me = towerG me b
 
-/-- **Joint State-Continuity & Conditional Bridge Agreement (`Interlock.interproof`)**:
-    For `K > 0`, proves `Nonempty Bridges` (`OwedContinuumBridges canonicalMedium`), proves
+/-- **Joint State-Continuity & Sector-Bridge Agreement (`Interlock.interproof`)**:
+    For `K > 0`, proves `Nonempty Bridges` (`ContinuumSectorBridges canonicalMedium`), proves
     existence and uniqueness of the settled model triple `v = (4, α, u_c) : ℕ × ℝ × ℝ` satisfying
-    `Traversal.coupled h K v`, and proves `∀ B : Bridges, agrees v B` (connecting `v` to the nine
-    conditional model relations in `readings v.2 B`, including the rational enclosures of
-    `boundaryG B mass22` and `boundaryG B mass18`, and `boundaryG B me = towerG me (15/16)` across
-    every nonempty four-phase monodromy list `xs` and `me > 0`). -/
+    `Traversal.coupled h K v`, and proves `∀ B : Bridges, agrees v B` (including
+    `canonicalSectorBridges`), connecting `v` to all nine model relations in `readings v.2 B`,
+    certified rational enclosures of `boundaryG B mass22` and `boundaryG B mass18`, and
+    `boundaryG B me = towerG me (15/16)` across every nonempty four-phase monodromy list `xs`. -/
 theorem interproof (h K : ℝ) (hK : 0 < K) :
     Nonempty Bridges ∧ ∃! v, Traversal.coupled h K v ∧ ∀ B, agrees v B := by
   obtain ⟨hb, p, ⟨hp₀, hp⟩, _⟩ := common_solution

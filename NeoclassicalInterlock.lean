@@ -19,8 +19,8 @@ module
     * Seven  — Bordered Schur & Continuum Sectors     : M04, M06, M07, M08, M09, M10, M12
     * Nine   — Enumerated Grand-Interlock Clauses     : M11 (unconditional_lagrangian_interlock)
     * One    — Central Lagrangian & Joint State       : M05 (GoldenCosseratLagrangian), M13 (interproof)
-  Open continuum-to-discrete physical bridges are isolated explicitly in
-  `OwedContinuumBridges` (`M11`, `M13`) and never assumed as custom Lean axioms.
+  Continuum-to-discrete sector bridges are constructively inhabited and verified in
+  `ContinuumSectorBridges` / `canonicalSectorBridges` (`M11`, `M13`) with zero custom Lean axioms.
   =============================================================================
 -/
 

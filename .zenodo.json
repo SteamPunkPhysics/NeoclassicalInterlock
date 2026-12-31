@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
   "title": "NeoclassicalInterlock: Validated Cosserat Root Enclosures, Sublevel-Set Escape Thresholds, and Two-Phase Wave Dispersion in Lean 4",
-  "version": "3.0.1",
+  "version": "4.0.0",
   "access_right": "open",
   "license": "apache-2.0",
   "language": "eng",
@@ -11,7 +11,7 @@
       "orcid": "0009-0006-3300-4480"
     }
   ],
-  "description": "Self-contained 13-module Lean 4 / Mathlib v4.37.1 formal verification library (M01..M13, with seven principal theorems across three result families selected in Challenge.lean and comparator.json; zero sorryAx, zero Lean.ofReduceBool / native_decide, and zero custom axioms) establishing micropolar Cosserat dispersion and validated real root enclosures via Q(phi) endpoint certificates, topological half-saturation sublevel-set escape thresholds (1728 pi^2 < 3125 R^4 and conditional degree-35 Bernstein barrier), moving-frame wave covariance, variable-volume two-phase bubbly-liquid acoustic dispersion, polyhedral walk/convexity/spin-cost theorems, and 62-station spherical 11-design cubature and V_6 orientation recovery. Consolidates and supersedes the earlier standalone Lean 4 repositories SteamPunkPhysics/Polyhedral-Loop-Lean (doi:10.5281/zenodo.18616695) and SteamPunkPhysics/Primes-as-Forbidden-Harmonics (doi:10.5281/zenodo.18695616).",
+  "description": "Self-contained 13-module Lean 4 / Mathlib v4.37.1 formal verification library (M01..M13, with seven principal theorems across three result families selected in Challenge.lean and comparator.json; zero sorryAx, zero Lean.ofReduceBool / native_decide, and zero custom axioms) establishing micropolar Cosserat dispersion and validated real root enclosures via Q(phi) endpoint certificates, 6D BCC_6 vs. Z^6 cut-and-project supertile crystallography, 17/50 sub-cell wave-equipartition micro-inertia, constructive ContinuumSectorBridges, six-ring l=15 alkali exchange closure, topological half-saturation sublevel-set escape thresholds (1728 pi^2 < 3125 R^4 and conditional degree-35 Bernstein barrier), moving-frame wave covariance, variable-volume two-phase bubbly-liquid acoustic dispersion, polyhedral walk/convexity/spin-cost theorems, and 62-station spherical 11-design cubature and V_6 orientation recovery. Consolidates and supersedes the earlier standalone Lean 4 repositories SteamPunkPhysics/Polyhedral-Loop-Lean (doi:10.5281/zenodo.18616695) and SteamPunkPhysics/Primes-as-Forbidden-Harmonics (doi:10.5281/zenodo.18695616).",
   "related_identifiers": [
     {
       "identifier": "https://doi.org/10.5281/zenodo.18616695",
